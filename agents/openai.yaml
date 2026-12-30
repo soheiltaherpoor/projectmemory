@@ -1,0 +1,4 @@
+interface:
+  display_name: ProjectMemory
+  short_description: Keep project decisions and handoffs current
+  default_prompt: Use $projectmemory to maintain a durable project checkpoint with decisions, verified work, unresolved questions and resumption steps. Respond in my language.
